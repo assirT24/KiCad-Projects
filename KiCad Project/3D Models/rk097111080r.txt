@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"10-27102020-117660";"";
+"REFERENCE";"RK097111080R";"";
+"TraceParts.PartTitle";"Alps Logarithmic Potentiometer with a 6 mm Dia. Shaft, 10kΩ, ±20%, 0.05W RK097111080R";"";
+"TraceParts.InstanceId";"10-27102020-117660CFMX1CVBCDTPWBH4XOYSTK834";"";
+"SUPPLIER";"ALPS";"";
+"DESIGN";"Alps Logarithmic Potentiometer with a 6 mm Dia. Shaft, 10kΩ, ±20%, 0.05W RK097111080R";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.0";"";
